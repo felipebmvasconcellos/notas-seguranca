@@ -1,2 +1,6 @@
-# notas-seguranca
-Anotações de estudo
+# notas de estudo – segurança da informação
+
+anotações do que estou aprendendo sobre segurança da informação e cibersegurança
+
+## diário
+- [dia 1 – 14/12/2026](2026-12-14-dia-1.md)
