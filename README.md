@@ -11,3 +11,4 @@ anotações do que estou aprendendo sobre segurança da informação e cibersegu
 - [dia 6 – 21/12/2026](2026-12-21-dia-6.md)
 - [dia 7 – 22/12/2026](2026-12-22-dia-7.md)
 - [dia 8 – 28/12/2026](2026-12-28-dia-8.md)
+- [dia 9 – 29/12/2026](2026-12-29-dia-9.md)
